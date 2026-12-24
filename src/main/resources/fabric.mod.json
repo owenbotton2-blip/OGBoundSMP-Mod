@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ogmodreporter",
+  "version": "1.0.1",
+  "name": "OGBoundSMP Mod",
+  "description": "Shares your installed mods and enabled resource packs with servers running OGModViewer, such as OGBoundSMP. It sends nothing to other servers and tells you in chat when it shares.",
+  "authors": ["OGBoundSMP"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.ogboundsmp.modreporter.ModReporter"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
